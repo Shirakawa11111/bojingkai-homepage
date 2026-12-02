@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The edge-dislocation symbol, in the site's copper on blue-black -->
+  <rect width="32" height="32" rx="7" fill="#15202a"/>
+  <path d="M7 22.5h18M16 22.5V8.5" stroke="#e39258" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+</svg>
